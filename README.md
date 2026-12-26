@@ -492,20 +492,6 @@ Class | Method | HTTP request | Description
 *PluginsApi* | [**generate_upload_url_plugins**](docs/PluginsApi.md#generate_upload_url_plugins) | **POST** /v1/plugins/uploads | Generate presigned URL for plugin upload
 *PluginsApi* | [**get_plugin**](docs/PluginsApi.md#get_plugin) | **GET** /v1/plugins/{plugin_id} | Get plugin details
 *PluginsApi* | [**list_plugins**](docs/PluginsApi.md#list_plugins) | **GET** /v1/plugins | List plugins in organization
-*PrivateApi* | [**accept_invitation_organizations**](docs/PrivateApi.md#accept_invitation_organizations) | **POST** /v1/private/organizations/invitations/accept | Accept Invitation
-*PrivateApi* | [**add_user_to_organization**](docs/PrivateApi.md#add_user_to_organization) | **POST** /v1/private/organizations/add-user | Add User To Organization Private
-*PrivateApi* | [**complete_tier_internal_batches_batch_id_num**](docs/PrivateApi.md#complete_tier_internal_batches_batch_id_num) | **POST** /v1/internal/batches/{batch_id}/tiers/{tier_num}/complete | Mark tier complete and trigger next tier (KISS - Engine callback)
-*PrivateApi* | [**configure_storage_cors_configurations**](docs/PrivateApi.md#configure_storage_cors_configurations) | **POST** /v1/private/configurations/storage/cors | Configure CORS for Object Storage
-*PrivateApi* | [**create_bootstrap_key_organizations_id_users_email**](docs/PrivateApi.md#create_bootstrap_key_organizations_id_users_email) | **POST** /v1/private/organizations/{organization_id}/users/{user_email}/bootstrap-key | Create Bootstrap Api Key
-*PrivateApi* | [**create_organization**](docs/PrivateApi.md#create_organization) | **POST** /v1/private/organizations | Create Organization Private
-*PrivateApi* | [**delete_organization**](docs/PrivateApi.md#delete_organization) | **DELETE** /v1/private/organizations/{organization_identifier} | Delete Organization Private
-*PrivateApi* | [**diagnose_clickhouse_configurations_diagnostics**](docs/PrivateApi.md#diagnose_clickhouse_configurations_diagnostics) | **GET** /v1/private/configurations/clickhouse/diagnostics | Diagnose ClickHouse Configuration
-*PrivateApi* | [**get_organization**](docs/PrivateApi.md#get_organization) | **GET** /v1/private/organizations/{organization_identifier} | Get Organization Private
-*PrivateApi* | [**get_pending_invitations_organizations_email**](docs/PrivateApi.md#get_pending_invitations_organizations_email) | **GET** /v1/private/organizations/invitations/{email} | Get Pending Invitations
-*PrivateApi* | [**get_storage_cors_configurations**](docs/PrivateApi.md#get_storage_cors_configurations) | **GET** /v1/private/configurations/storage/cors | Get Current CORS Configuration
-*PrivateApi* | [**remove_user_from_organization**](docs/PrivateApi.md#remove_user_from_organization) | **POST** /v1/private/organizations/remove-user | Remove User From Organization Private
-*PrivateApi* | [**update_organization**](docs/PrivateApi.md#update_organization) | **PATCH** /v1/private/organizations/{organization_identifier} | Update Organization Private
-*PrivateApi* | [**update_task_status_internal**](docs/PrivateApi.md#update_task_status_internal) | **POST** /v1/internal/tasks/{task_id}/status | Update task status (Engine callback)
 *PublicNotificationsAPIApi* | [**unsubscribe_from_nudges_notifications**](docs/PublicNotificationsAPIApi.md#unsubscribe_from_nudges_notifications) | **GET** /v1/public/notifications/unsubscribe | Unsubscribe From Nudges
 *PublicPagesAPIApi* | [**execute_page_search_slug**](docs/PublicPagesAPIApi.md#execute_page_search_slug) | **POST** /v1/public/pages/{slug}/search | Execute a Page tab search
 *PublicPagesAPIApi* | [**get_page_config_slug**](docs/PublicPagesAPIApi.md#get_page_config_slug) | **GET** /v1/public/pages/{slug} | Get public Page config
